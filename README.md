@@ -14,32 +14,29 @@ I create content about AI and crypto on X (@balance0014), while continuing to re
 
 #### Open source
 
-**Crypto**
+**Crypto research**
 
-- [Post-Quantum Blockchains](https://github.com/Balance0014/post-quantum-blockchains): an open, source-checked map of which blockchains use post-quantum cryptography, plus algorithm comparisons and Bitcoin migration. [Submit a project](https://github.com/Balance0014/post-quantum-blockchains/issues/new?template=new-project.yml).
-  - [Bitcoin migration and the coins left behind](https://github.com/Balance0014/post-quantum-blockchains/tree/main/research/bitcoin-migration/r8-bruter): r8's BRUTER framework, holder rights and a historical capacity calculation, with English and Chinese diagrams.
-- [telegram-rug-checker](https://github.com/Balance0014/telegram-rug-checker): a Telegram bot that checks a token before you buy (honeypot, taxes, owner powers, liquidity lock) and watches its liquidity after. Runs on Cloudflare Workers with free data sources.
+- [Post-quantum blockchain map](https://github.com/Balance0014/post-quantum-blockchains): an open, source-checked map of which blockchains use post-quantum cryptography, plus algorithm comparisons and Bitcoin migration. [Submit a project](https://github.com/Balance0014/post-quantum-blockchains/issues/new?template=new-project.yml).
+  - [Bitcoin migration and the coins left behind](https://github.com/Balance0014/post-quantum-blockchains/blob/main/research/bitcoin-migration/r8-bruter/README.md): r8's BRUTER framework, holder rights and a historical capacity calculation, with English and Chinese diagrams.
+- [Rug-pull and honeypot checker bot for Telegram](https://github.com/Balance0014/telegram-rug-checker): a Telegram bot that checks a token before you buy (honeypot, taxes, owner powers, liquidity lock) and watches its liquidity after. Runs on Cloudflare Workers with free data sources.
+- [Bitcoin and economic cycle dashboard](https://github.com/Balance0014/cycle-board-public): where Bitcoin and the economy sit in their cycles, from public macro, rate, commodity and crypto history, with reproducible calculations and a macOS menu bar app.
 
-**Running AI agents**
+**Claude Code and AI agents**
 
-- [claim-check](https://github.com/Balance0014/claude-code-claim-check): a Claude Code hook. Your coding agent can't say "fixed" until it shows the proof.
-- [one-person-ai-company](https://github.com/Balance0014/one-person-ai-company): how I run a one-person company on AI agents. Eight lessons, templates and four checks.
-- [when-to-clear](https://github.com/Balance0014/claude-code-when-to-clear): how much of your Claude Code usage goes to re-reading long conversations, and when to /clear.
+- [Claude Code Stop hook that checks "done" claims](https://github.com/Balance0014/claude-code-claim-check): your coding agent can't say "fixed" until it shows the proof.
+- [Claude Code token usage report and /clear reminder](https://github.com/Balance0014/claude-code-when-to-clear): how much of your Claude Code usage goes to re-reading long conversations, and when to /clear.
+- [One-person AI company playbook](https://github.com/Balance0014/one-person-ai-company): how I run a one-person company on AI agents. Eight lessons, templates and four checks.
+
+**AI video and content**
+
+- [Explainer video skill for coding agents](https://github.com/Balance0014/source-to-explainer-video): turn a project link or document into a short motion explainer.
+- [AI pet video storyboard skill](https://github.com/Balance0014/ai-pet-short-video-director): plan AI pet videos shot by shot before you spend generation credits.
+- [Translate English videos to Chinese subtitles](https://github.com/Balance0014/video-translation-x-post): bilingual subtitles, credit to the creator and ready-to-post copy for X.
+- [Trending GitHub projects to X posts](https://github.com/Balance0014/github-to-x-posts): find GitHub projects worth sharing and turn them into Chinese X posts.
 
 **Finding users**
 
-- [reddit-lead-finder](https://github.com/Balance0014/reddit-lead-finder): a Chrome extension that finds Reddit posts from people stuck on the problem your product solves, and drafts replies you post yourself.
-
-**Data**
-
-- [cycle-board-public](https://github.com/Balance0014/cycle-board-public): an economic and crypto cycle dashboard built on public macro, rate, commodity and crypto history, with reproducible calculations and a macOS menu bar app.
-
-**Content and video**
-
-- [source-to-explainer-video](https://github.com/Balance0014/source-to-explainer-video): turn a project link or document into a short motion explainer.
-- [ai-pet-short-video-director](https://github.com/Balance0014/ai-pet-short-video-director): plan AI pet videos shot by shot before you spend generation credits.
-- [github-to-x-posts](https://github.com/Balance0014/github-to-x-posts): find GitHub projects worth sharing and turn them into Chinese X posts.
-- [video-translation-x-post](https://github.com/Balance0014/video-translation-x-post): translate English videos into Chinese, with bilingual subtitles and post copy.
+- [Reddit lead finder Chrome extension](https://github.com/Balance0014/reddit-lead-finder): finds Reddit posts from people stuck on the problem your product solves, and drafts replies you post yourself.
 
 ---
 
