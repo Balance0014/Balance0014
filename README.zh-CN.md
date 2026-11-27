@@ -6,9 +6,9 @@ AI 与加密内容创作者 · 13 年增长经验 · 抗量子研究与投资 ·
 
 我现在主要在 X（@balance0014）做 AI 和加密相关的内容创作，同时继续研究和投资抗量子区块链，从 2020 年开始关注这个方向。我也用 AI 辅助研究、创作和开发，把实际需求做成工具，在这里开源分享。
 
-**最近更新（2026 年 11 月 4 日）**：开源两个工具。[telegram-rug-checker](https://github.com/Balance0014/telegram-rug-checker) 买币前查合约、买后盯流动性；[reddit-lead-finder](https://github.com/Balance0014/reddit-lead-finder) 在 Reddit 上找出正被你能解决的问题卡住的人。
+**最近更新（2026 年 11 月 27 日）**：[抗量子区块链全景图](https://github.com/Balance0014/post-quantum-blockchains)开放收录。你的项目用上了抗量子密码，可以[填表提交](https://github.com/Balance0014/post-quantum-blockchains/issues/new?template=new-project.yml)；每条都对照一手出处核对，收录免费。
 
-**2026 年 11 月 3 日**：抗量子研究加入比特币迁移专题，附原版中英文图解。
+**2026 年 11 月 4 日**：开源两个工具。[telegram-rug-checker](https://github.com/Balance0014/telegram-rug-checker) 买币前查合约、买后盯流动性；[reddit-lead-finder](https://github.com/Balance0014/reddit-lead-finder) 在 Reddit 上找出正被你能解决的问题卡住的人。
 
 ---
 
@@ -16,7 +16,7 @@ AI 与加密内容创作者 · 13 年增长经验 · 抗量子研究与投资 ·
 
 **加密货币**
 
-- [抗量子区块链研究](https://github.com/Balance0014/post-quantum-blockchains)：项目部署、算法对比与比特币迁移。
+- [抗量子区块链研究](https://github.com/Balance0014/post-quantum-blockchains/blob/main/README.zh-CN.md)：开放收录的抗量子区块链全景图，逐条核对出处；另有算法对比与比特币迁移。[提交项目](https://github.com/Balance0014/post-quantum-blockchains/issues/new?template=new-project.yml)。
   - [比特币迁移与未迁移资金](https://github.com/Balance0014/post-quantum-blockchains/blob/main/research/bitcoin-migration/r8-bruter/README.zh-CN.md)：r8 的 BRUTER 框架、持有人权益与历史容量算例，附中英文图解。
 - [telegram-rug-checker](https://github.com/Balance0014/telegram-rug-checker/blob/main/README.zh-CN.md)：Telegram 机器人。买币前查合约（貔貅、税、项目方权限、流动性锁），买后盯流动性。跑在 Cloudflare Workers 上，数据源全免费。
 
@@ -32,7 +32,7 @@ AI 与加密内容创作者 · 13 年增长经验 · 抗量子研究与投资 ·
 
 **数据**
 
-- [gapmine-startup-ideas](https://github.com/Balance0014/gapmine-startup-ideas)：开放数据集，收录大家在要、但还没人做的产品需求。
+- [cycle-board-public](https://github.com/Balance0014/cycle-board-public)：经济周期结论看板。用公开的宏观、利率、商品和加密货币历史算周期规律，可复算，附 macOS 菜单栏 app。
 
 **内容与视频**
 

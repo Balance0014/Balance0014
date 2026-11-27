@@ -6,9 +6,9 @@ AI & crypto content creator · 13 years in growth · Post-quantum research & inv
 
 I create content about AI and crypto on X (@balance0014), while continuing to research and invest in post-quantum blockchains, a field I've followed since 2020. I also use AI to support research, content creation, and development, turning practical needs into tools that I open source here.
 
-**Latest, Nov 4, 2026:** two tools are now open source. [telegram-rug-checker](https://github.com/Balance0014/telegram-rug-checker) checks a token before you buy and watches its liquidity after; [reddit-lead-finder](https://github.com/Balance0014/reddit-lead-finder) finds Reddit posts from people stuck on the problem your product solves.
+**Latest, Nov 27, 2026:** the [post-quantum blockchain map](https://github.com/Balance0014/post-quantum-blockchains) is now open for submissions. If your project uses post-quantum cryptography, [submit it](https://github.com/Balance0014/post-quantum-blockchains/issues/new?template=new-project.yml). Every entry is checked against primary sources, and listing is free.
 
-**Nov 3, 2026:** Bitcoin migration joins the post-quantum research, with the original English and Chinese diagrams.
+**Nov 4, 2026:** two tools are now open source. [telegram-rug-checker](https://github.com/Balance0014/telegram-rug-checker) checks a token before you buy and watches its liquidity after; [reddit-lead-finder](https://github.com/Balance0014/reddit-lead-finder) finds Reddit posts from people stuck on the problem your product solves.
 
 ---
 
@@ -16,7 +16,7 @@ I create content about AI and crypto on X (@balance0014), while continuing to re
 
 **Crypto**
 
-- [Post-Quantum Blockchains](https://github.com/Balance0014/post-quantum-blockchains): project deployments, algorithm comparisons and Bitcoin migration.
+- [Post-Quantum Blockchains](https://github.com/Balance0014/post-quantum-blockchains): an open, source-checked map of which blockchains use post-quantum cryptography, plus algorithm comparisons and Bitcoin migration. [Submit a project](https://github.com/Balance0014/post-quantum-blockchains/issues/new?template=new-project.yml).
   - [Bitcoin migration and the coins left behind](https://github.com/Balance0014/post-quantum-blockchains/tree/main/research/bitcoin-migration/r8-bruter): r8's BRUTER framework, holder rights and a historical capacity calculation, with English and Chinese diagrams.
 - [telegram-rug-checker](https://github.com/Balance0014/telegram-rug-checker): a Telegram bot that checks a token before you buy (honeypot, taxes, owner powers, liquidity lock) and watches its liquidity after. Runs on Cloudflare Workers with free data sources.
 
@@ -32,7 +32,7 @@ I create content about AI and crypto on X (@balance0014), while continuing to re
 
 **Data**
 
-- [gapmine-startup-ideas](https://github.com/Balance0014/gapmine-startup-ideas): an open dataset of products people are asking for that nobody has built yet.
+- [cycle-board-public](https://github.com/Balance0014/cycle-board-public): an economic and crypto cycle dashboard built on public macro, rate, commodity and crypto history, with reproducible calculations and a macOS menu bar app.
 
 **Content and video**
 
