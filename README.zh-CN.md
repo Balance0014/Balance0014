@@ -6,7 +6,9 @@ AI 与加密内容创作者 · 13 年增长经验 · 抗量子研究与投资 ·
 
 我现在主要在 X（@balance0014）做 AI 和加密相关的内容创作，同时继续研究和投资抗量子区块链，从 2020 年开始关注这个方向。我也用 AI 辅助研究、创作和开发，把实际需求做成工具，在这里开源分享。
 
-**最近更新（2026 年 11 月 27 日）**：[抗量子区块链全景图](https://github.com/Balance0014/post-quantum-blockchains)开放收录。你的项目用上了抗量子密码，可以[填表提交](https://github.com/Balance0014/post-quantum-blockchains/issues/new?template=new-project.yml)；每条都对照一手出处核对，收录免费。
+**最近更新（2026 年 12 月 2 日）**：[加密研究技能包](https://github.com/Balance0014/crypto-research-skills)开源。用大白话问 Claude Code 或其他 AI 助手：这个代币有没有跑路、貔貅盘的迹象，比特币现在处在周期的哪个位置，某条链的抗量子签名走到哪一步。它用免费公开数据回答，并附出处。
+
+**2026 年 11 月 27 日**：[抗量子区块链全景图](https://github.com/Balance0014/post-quantum-blockchains)开放收录。你的项目用上了抗量子密码，可以[填表提交](https://github.com/Balance0014/post-quantum-blockchains/issues/new?template=new-project.yml)；每条都对照一手出处核对，收录免费。
 
 **2026 年 11 月 4 日**：开源两个工具。[telegram-rug-checker](https://github.com/Balance0014/telegram-rug-checker) 买币前查合约、买后盯流动性；[reddit-lead-finder](https://github.com/Balance0014/reddit-lead-finder) 在 Reddit 上找出正被你能解决的问题卡住的人。
 
@@ -16,6 +18,7 @@ AI 与加密内容创作者 · 13 年增长经验 · 抗量子研究与投资 ·
 
 **加密货币**
 
+- [加密研究技能包](https://github.com/Balance0014/crypto-research-skills)：给 Claude Code 和其他 AI 助手用。用大白话问代币有没有跑路、貔貅盘迹象，比特币周期在哪，某条链抗量子进展到哪一步。数据全免费公开，不用 API 密钥。
 - [抗量子区块链研究](https://github.com/Balance0014/post-quantum-blockchains/blob/main/README.zh-CN.md)：开放收录的抗量子区块链全景图，逐条核对出处；另有算法对比与比特币迁移。[提交项目](https://github.com/Balance0014/post-quantum-blockchains/issues/new?template=new-project.yml)。
   - [比特币迁移与未迁移资金](https://github.com/Balance0014/post-quantum-blockchains/blob/main/research/bitcoin-migration/r8-bruter/README.zh-CN.md)：r8 的 BRUTER 框架、持有人权益与历史容量算例，附中英文图解。
 - [telegram-rug-checker](https://github.com/Balance0014/telegram-rug-checker/blob/main/README.zh-CN.md)：Telegram 机器人。买币前查合约（貔貅、税、项目方权限、流动性锁），买后盯流动性。跑在 Cloudflare Workers 上，数据源全免费。

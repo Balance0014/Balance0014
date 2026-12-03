@@ -6,7 +6,9 @@ AI & crypto content creator · 13 years in growth · Post-quantum research & inv
 
 I create content about AI and crypto on X (@balance0014), while continuing to research and invest in post-quantum blockchains, a field I've followed since 2020. I also use AI to support research, content creation, and development, turning practical needs into tools that I open source here.
 
-**Latest, Nov 27, 2026:** the [post-quantum blockchain map](https://github.com/Balance0014/post-quantum-blockchains) is now open for submissions. If your project uses post-quantum cryptography, [submit it](https://github.com/Balance0014/post-quantum-blockchains/issues/new?template=new-project.yml). Every entry is checked against primary sources, and listing is free.
+**Latest, Dec 2, 2026:** [crypto research skills](https://github.com/Balance0014/crypto-research-skills) are open source. Ask Claude Code or another AI agent, in plain words, whether a token shows rug-pull signs, where the Bitcoin cycle stands, or how far a blockchain is on post-quantum signatures. It answers from free public data and cites its sources.
+
+**Nov 27, 2026:** the [post-quantum blockchain map](https://github.com/Balance0014/post-quantum-blockchains) is now open for submissions. If your project uses post-quantum cryptography, [submit it](https://github.com/Balance0014/post-quantum-blockchains/issues/new?template=new-project.yml). Every entry is checked against primary sources, and listing is free.
 
 **Nov 4, 2026:** two tools are now open source. [telegram-rug-checker](https://github.com/Balance0014/telegram-rug-checker) checks a token before you buy and watches its liquidity after; [reddit-lead-finder](https://github.com/Balance0014/reddit-lead-finder) finds Reddit posts from people stuck on the problem your product solves.
 
@@ -16,6 +18,7 @@ I create content about AI and crypto on X (@balance0014), while continuing to re
 
 **Crypto research**
 
+- [Crypto research skills for Claude Code and AI agents](https://github.com/Balance0014/crypto-research-skills): ask in plain words whether a token shows rug-pull or honeypot signs, where the Bitcoin cycle stands, or how far a blockchain is on post-quantum signatures. Free public data, no API keys.
 - [Post-quantum blockchain map](https://github.com/Balance0014/post-quantum-blockchains): an open, source-checked map of which blockchains use post-quantum cryptography, plus algorithm comparisons and Bitcoin migration. [Submit a project](https://github.com/Balance0014/post-quantum-blockchains/issues/new?template=new-project.yml).
   - [Bitcoin migration and the coins left behind](https://github.com/Balance0014/post-quantum-blockchains/blob/main/research/bitcoin-migration/r8-bruter/README.md): r8's BRUTER framework, holder rights and a historical capacity calculation, with English and Chinese diagrams.
 - [Rug-pull and honeypot checker bot for Telegram](https://github.com/Balance0014/telegram-rug-checker): a Telegram bot that checks a token before you buy (honeypot, taxes, owner powers, liquidity lock) and watches its liquidity after. Runs on Cloudflare Workers with free data sources.
